@@ -1,4 +1,4 @@
-package com.alejandromax.primeraPractica.controller;
+package com.dennissierra.primeraPractica.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -13,8 +13,8 @@ public class UsuarioController {
     @GetMapping("/usuario")
     public String mostrarPerfil(Model model) {
 
-        model.addAttribute("Nombre", "Juan");
-        model.addAttribute("Edad", 20);
+        model.addAttribute("Nombre", "Dennis");
+        model.addAttribute("Edad", 17);
 
         List<String> habilidades = Arrays.asList("Java", "Spring Boot", "HTML");
         model.addAttribute("Habilidades", habilidades);

@@ -1,4 +1,4 @@
-package com.alejandromax.primeraPractica.controller;
+package com.dennissierra.primeraPractica.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -9,9 +9,9 @@ public class DatosController {
 
     @GetMapping("/datos")
     public String mostrarDatos(Model model) {
-        model.addAttribute("Nombre", "Alejandro Benjamin");
-        model.addAttribute("Apellido", "Max Lopez");
-        model.addAttribute("Edad", 21);
+        model.addAttribute("Nombre", "Dennis Yared");
+        model.addAttribute("Apellido", "Sierra Perez");
+        model.addAttribute("Edad", 17);
 
         return "datos";
     }
